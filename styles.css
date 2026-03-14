@@ -1,0 +1,38 @@
+/* default blur for our target post selectors (applies ASAP) */
+article div[lang],
+[data-testid="tweetText"],
+div[data-testid="post-container"],
+div[data-test-id="post-content"],
+div.C4VMK > span {
+  filter: blur(9px) !important;
+  transition: filter 200ms ease;
+}
+
+/* when we verify, we add this class to remove the blur */
+.bert-unblur {
+  filter: none !important;
+}
+
+/* overlay & label */
+.bert-overlay {
+  position: absolute;
+  inset: 0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  pointer-events:none;
+  color: white;
+  font-size: 13px;
+  background: rgba(0,0,0,0.35);
+}
+.bert-label {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  pointer-events: none;
+}
